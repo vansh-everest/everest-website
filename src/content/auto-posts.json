@@ -1,5 +1,66 @@
 [
   {
+    "slug": "how-to-earn-more-in-uber-with-a-weekly-driving-plan",
+    "locale": "en",
+    "title": "How to Earn More in Uber With a Weekly Driving Plan",
+    "excerpt": "A simple weekly plan for choosing hours, locations, breaks, documents and app checks before your next driving week.",
+    "body": [
+      "Many drivers search for how to earn more in uber, but the better question is how to plan your week before you press GO. This guide shows you how to choose working hours, starting areas, breaks, phone checks and weekly app reviews in a practical way.",
+      "## Build your week around busy hours",
+      "Uber Help says that, in most cities, trip demand is usually highest on weekends, during rush hours, and in the evening. Do not treat every hour the same. Before the week starts, open the Driver app and check Hourly Trends, then choose your city under “View For” so the plan matches where you actually drive.",
+      "Use this as your first filter for start and stop time. If your city shows stronger demand in the morning rush, start before that window instead of reaching the road after it is already busy. If your better rides usually come in the evening, keep energy for that period instead of spending the whole day waiting in weak areas.",
+      "The heat map is useful for where to begin the day. Uber Help says it shows different colour levels for low, high and surging demand, and zooming in can show surge estimates as multiples. Treat it as a guide, not a promise, because demand can change quickly with traffic, weather, office timings and events.",
+      "## Choose starting points and trip offers carefully",
+      "Your first pickup area can affect the full day. A good starting point is not only the nearest main road. It should be a place where riders are likely to request trips, where you can move out easily after dropoff, and where you are not wasting fuel or battery in a long queue without information.",
+      "Uber says Upfront Fares use trip details, demand and data. The trip details include estimated trip length, estimated trip duration, pickup location and dropoff location. Demand can include surge pricing, how busy your area is, how busy the destination is, the chance of getting another trip quickly, and traffic.",
+      "This means you should read the offer before accepting. Look at where the trip goes, how far the pickup is, and how much time the trip may take. If two offers look similar, the one that ends in a busier area may help the next trip come faster than one ending far from demand.",
+      "Business Standard reported on October 29, 2026 that a simplified Uber Driver App brings earnings, trip details and important updates together for easier access. Use those screens during waiting time, not while the car is moving. A few seconds of checking before the next trip can help you avoid starting in the wrong direction.",
+      "## Plan breaks before you become tired",
+      "A weekly plan should include rest, food, water, toilet stops and fuel, CNG or charging time. If you wait until you are too tired, your driving quality and patience can drop. The Meghalaya Transport Department’s road safety page tells drivers to check vehicle condition every morning and to stop when sleepy while driving and rest.",
+      "Put breaks near natural gaps in demand. For example, if your app and your own experience show a slow period after the morning rush, use that time for food, tyre check, refuelling or charging. This keeps your stronger hours free for trips instead of standing at a pump or charger when riders are active.",
+      "Do not stretch the end of the day only because one more trip is visible. Decide a stop time before the shift begins, especially for night driving. If the last trip takes you far from home, pause and check whether returning empty will waste time, fuel and energy.",
+      "## Keep the phone, car and documents ready",
+      "Your phone is your meter, map, trip screen and earnings record. Start with enough charge, a working cable, mobile data and a mount that lets you see navigation without holding the phone. Keep the app updated before you begin, because updating during a busy hour can cost you time.",
+      "Keep documents ready in the car and on your phone where allowed by your city rules. The Meghalaya Transport Department tells drivers to carry their licence and relevant vehicle papers. Uber’s driver pages also show that the app gives trip and earnings information, so your phone should be ready before the first request, not fixed after the rider calls.",
+      "Check simple car items before you go online. Tyres, lights, horn, mirrors, brakes and fuel level can affect the full day. The same government road safety page tells drivers to check the vehicle every morning and notes that tyre pressure should be checked every week.",
+      "## Read the week’s earnings and adjust the next week",
+      "Uber Help says you can view earnings in the app by opening the menu, tapping Earnings, and choosing See details. It also says weekly statements come by email and on the dashboard every Monday. The weekly cycle starts on Monday at 4:00 AM and ends the following Monday at 3:59 AM.",
+      "Use Monday as your review day. Compare which days gave better results, which starting areas worked, and which hours had too much waiting. Do not look only at the total amount. Also look at trips, cash-outs, fees, adjustments and the time you spent reaching pickup points.",
+      "Then change one thing for the next week. You may start earlier on a strong day, avoid a weak area, take your break at a better time, or stop before a long empty return. Small changes are easier to test than changing the whole routine at once.",
+      "If you need a car for app-based driving, Everest Fleet can be one place to ask."
+    ],
+    "published": true,
+    "date": "2026-11-06",
+    "coverImage": {
+      "label": "Daily post cover",
+      "url": "/blog/auto/how-to-earn-more-in-uber-with-a-weekly-driving-plan.webp",
+      "alt": "Phone mount, keys and folded document on a white car dashboard in midday sun"
+    },
+    "sources": [
+      {
+        "title": "सबसे ज़्यादा राइडर कब और कहाँ पर मिलेंगे?",
+        "url": "https://help.uber.com/hi-IN/driving-and-delivering/article/when-and-where-are-the-most-riders?nodeId=d88f5fd2-59a1-4d84-a2ed-609d05b058d2"
+      },
+      {
+        "title": "Upfront Fares, explained",
+        "url": "https://www.uber.com/in/en/drive/basics/tracking-your-earnings/"
+      },
+      {
+        "title": "ट्रिप की कमाई देखना",
+        "url": "https://help.uber.com/hi-IN/riders/article/ritomzet-bekijken?nodeId=ceebe501-e329-4891-98dd-f1cc026137ad"
+      },
+      {
+        "title": "Uber expands driver earning options, strengthens safety features in India",
+        "url": "https://www.business-standard.com/amp/companies/news/uber-expands-driver-earning-options-strengthens-safety-features-in-india-126102901173_1.html"
+      },
+      {
+        "title": "Road Safety",
+        "url": "https://megtransport.gov.in/roadsafety.html"
+      }
+    ],
+    "series": "earnings-shift-plan"
+  },
+  {
     "slug": "cab-driver-earnings-per-hour-after-fuel-cost",
     "locale": "en",
     "title": "Cab Driver Earnings Per Hour After Fuel Cost",
