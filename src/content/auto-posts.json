@@ -1,5 +1,60 @@
 [
   {
+    "slug": "telangana-automated-driving-test-tracks-driver-guide",
+    "locale": "en",
+    "title": "Telangana Automated Driving Test Tracks Driver Guide",
+    "excerpt": "Learn what Telangana’s new automated licence test tracks mean for cab drivers and how to prepare for your DL test.",
+    "body": [
+      "Telangana is getting 12 automated driving licence test tracks across six locations. If you plan to apply for a fresh driving licence, add a vehicle class, or prepare a driver in your family, this guide explains what will change and what you should do before your test.",
+      "## What is changing in Telangana",
+      "Maruti Suzuki India Limited has signed a memorandum of agreement with the Telangana Transport Department to set up 12 Automated Driving Licence Test Tracks. The Week reported that the agreement was announced on November 5, 2026, and that the tracks will be built under the company’s CSR initiative.",
+      "The official Maruti Suzuki release says the six locations are Ibrahimpatnam, Kondapur, Uppal, Medchal, Nagole and Karimnagar. Ibrahimpatnam and Kondapur are in Ranga Reddy district. Uppal, Medchal and Nagole are in Medchal district, and Karimnagar is the sixth location.",
+      "These tracks are meant to make the driving test more computer based. Maruti Suzuki says the tracks will use high-definition cameras, RFID sensors, real-time analytics and an integrated IT system for rule-based testing under the Central Motor Vehicle Rules.",
+      "## Who should pay attention",
+      "This matters most if you are applying for a Light Motor Vehicle licence, adding LMV to an existing licence, or preparing for a Heavy Motor Vehicle test. For a cab driver, LMV is the main category used for car driving, while HMV is for heavier vehicles.",
+      "According to Maruti Suzuki, the automated tracks will handle Two-Wheeler, Light Motor Vehicle and Heavy Motor Vehicle driving licence testing. Heavy Motor Vehicle testing will be available only at Nagole and Karimnagar. If you are applying for an HMV test, check the test location carefully before booking your slot.",
+      "The new tracks do not change the basic rule that you must first have a valid learner’s licence for the vehicle class. The Telangana Transport Department says a person who has held a valid learner’s licence for at least 30 days is eligible to appear for the permanent driving licence test.",
+      "If your learner’s licence is close to expiry and you cannot find a slot, the department says slots are subject to availability. It also says that if the learner’s licence expires, you must take a new learner’s licence and then wait at least 30 days from the new issue date before applying again for the driving test.",
+      "## How to book your DL test slot",
+      "For a permanent driving licence in Telangana, the Transport Department says you must file the application online through its portal and schedule an appointment. It also says manual applications are not allowed.",
+      "After you get your learner’s licence, go to the Telangana Transport Department website and use Online Services to book a slot for Fresh Driving Licence or Addition of Class of Vehicle. The department’s FAQ says you must pay the fee and user charges online, and you will receive an acknowledgement with your appointment details, payment details and the documents you need to bring.",
+      "For Hyderabad, Ranga Reddy and Medchal Malkajgiri districts, the FAQ says you can book a driving test on any track of your choice. For other districts, the slots are shown for the track where the learner’s licence was issued.",
+      "The department says a slot can be modified once through the same transport portal. It also says there are no emergency slots, so plan your licence work early if you need the licence for a job, joining a platform, or adding a new vehicle class.",
+      "## What to carry and how to prepare",
+      "Carry the acknowledgement from your slot booking, your learner’s licence, and the original documents mentioned in your appointment slip. The Telangana Transport Department says you must visit the selected driving testing track on the date and time of your slot with the vehicle and relevant documents.",
+      "The department also says the applicant should bring a vehicle of the type for which the application is made. If you are applying for LMV, practise in a car similar to the one you will take for the test. Spend time on slow-speed control, steering correction, reverse movement, parking judgement, mirrors and smooth clutch use if the car is manual.",
+      "Because automated tracks use cameras, sensors and computerised evaluation, drive cleanly and steadily instead of rushing. Stop at the correct place, keep the vehicle within markings, use mirrors, avoid sudden movements and listen carefully to instructions at the track.",
+      "Do not depend on anyone who says they can arrange a slot outside the system. The Telangana Transport Department says it has no agents or touts, no one can allot a slot out of turn, and slot booking is fully automated.",
+      "If you are learning for cab work, treat the licence test as the first step. After the test, keep practising city driving, night driving, hill starts, U-turns, parking, fuel planning and passenger pick-up discipline before you start long hours on the road.",
+      "If you need a car to start driving, Everest Fleet is one place you can go for a car."
+    ],
+    "published": true,
+    "date": "2026-11-08",
+    "coverImage": {
+      "label": "Daily post cover",
+      "url": "/blog/auto/telangana-automated-driving-test-tracks-driver-guide.webp",
+      "alt": "Busy Indian city junction with silver cars and buses in golden hour light"
+    },
+    "sources": [
+      {
+        "title": "Maruti Suzuki signs Memorandum of Agreement with Transport Department, Government of Telangana, to set up 12 automated driving license test tracks across 6 locations under its CSR initiative",
+        "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2026/november/maruti-suzuki-signs-moa-with-trnsprt-dpt-gov-of-tg-to-set-up-twleve-adtts-across-six-locns-under-csr"
+      },
+      {
+        "title": "Maruti Suzuki to set up 12 automated driving licence test tracks in Telangana",
+        "url": "https://www.theweek.in/wire-updates/business/2026/11/05/maruti-suzuki-to-set-up-12-automated-driving-licence-test-tracks-in-telangana.html"
+      },
+      {
+        "title": "Permanent Licence",
+        "url": "https://www.transport.telangana.gov.in/html/driving-licence-prmanent.html"
+      },
+      {
+        "title": "FAQ's: Driving Test",
+        "url": "https://www.transport.telangana.gov.in/html/faq-driving-test.html"
+      }
+    ]
+  },
+  {
     "slug": "ahmedabad-cng-price-at-rs-10077-per-kg-driver-guide",
     "locale": "en",
     "title": "Ahmedabad CNG Price at Rs 100.77 per kg Driver Guide",
