@@ -1,5 +1,60 @@
 [
   {
+    "slug": "digilocker-mparivahan-documents-guide-for-cab-drivers",
+    "locale": "en",
+    "title": "DigiLocker and mParivahan Documents Guide for Cab Drivers",
+    "excerpt": "Learn which vehicle papers you can show on your phone and what to check before starting a cab shift.",
+    "body": [
+      "This guide covers how you can use DigiLocker and mParivahan for driving documents during daily cab work. The Ministry of Road Transport and Highways has allowed key vehicle papers to be shown in electronic form through these official apps, if the records are available there.",
+      "## What you can show on the phone",
+      "The Ministry of Road Transport and Highways said in its Standard Operating Procedure that a driver or vehicle owner may present the registration certificate, insurance, fitness, permit, driving licence, pollution under control certificate and other transport documents in electronic form. These can be shown through DigiLocker or mParivahan.",
+      "This matters for cab drivers because a work day often includes airport roads, toll roads, city checks and long waiting hours. If your documents are properly available in the official app, you do not have to depend only on paper copies kept in the glove box.",
+      "The important point is the source of the document. The Ministry said the electronic record must be available on DigiLocker or mParivahan to be treated like the original document under the Information Technology Act, 2000. If the e-document is not available on these apps, it will not get the same treatment.",
+      "That means you should not depend only on a photo saved in your phone gallery or a forwarded PDF in a chat. Before you start driving, open the app and check that the document loads inside the app.",
+      "## Which app to use and what each one shows",
+      "DigiLocker is run by the Ministry of Electronics and Information Technology. The Ministry of Road Transport and Highways said DigiLocker can pull a citizen’s driving licence or registration certificate details from VAHAN and make them available in electronic form in the DigiLocker app.",
+      "mParivahan is provided by the Ministry of Road Transport and Highways through NIC. According to the Ministry, mParivahan can show RC details, driving licence details, fitness validity, insurance validity and permit validity on a real-time basis by using the driving licence number or vehicle registration number.",
+      "For daily cab work, it is sensible to keep both apps ready. Sometimes one app may be easier for a particular record, while the other may show vehicle validity details more clearly. Delhi Traffic Police also points drivers to download DigiLocker and Nextgen mParivahan from its page on documents required while driving.",
+      "You should use the same mobile number and identity details that help you access your official records. After installing the apps, add your driving licence and vehicle registration certificate, then open each document once to confirm it is visible. Do this before duty hours, not when you are stopped on the road.",
+      "## Key dates and rule background",
+      "The Ministry said the Central Motor Vehicles Rules were amended in November 2018 to allow production of transport documents in electronic form. On 18 December 2018, the Press Information Bureau said the Ministry had issued a Standard Operating Procedure for acceptance of transport-related information in electronic form.",
+      "On 20 September 2019, the Press Information Bureau again published the Ministry’s explanation of the detailed SOP. It said paper documents were no longer necessary when the electronic documents are available in DigiLocker or mParivahan.",
+      "The mParivahan ministry advisory page lists official items related to this subject, including the 8 August 2018 acceptance of driving licence, registration certificate or other documents through DigiLocker or mParivahan, the 19 November 2018 production of transport documents in electronic form, and the 17 December 2018 SOP for validation.",
+      "For you, the takeaway is simple. The rule is not new, but many drivers still get confused between a valid app document and a normal mobile photo. Use the official apps and keep them working on your phone.",
+      "## What to check before every shift",
+      "Before leaving home or the parking place, open DigiLocker or mParivahan and check that your driving licence and vehicle RC are visible. Then check insurance validity, fitness validity, permit validity and PUC status wherever the app shows them for your vehicle.",
+      "Keep your phone charged because the document has to be shown from the phone. If your work day is long, carry a charging cable or power bank. If mobile data is weak, the Ministry has said enforcement agencies can verify the mParivahan QR code offline, but you should still keep your app ready before you enter a low-network area.",
+      "If you drive a car used for passenger trips, do not wait until a document expires. Check the dates at the start of the week and plan renewals early. A small habit of checking documents can save time during airport trips, toll routes and late-night city driving.",
+      "Also keep the physical papers safely at home or in the car if your owner or company process requires it. The phone record is useful on the road, but your own file should still stay organised for renewals, claims, service work and RTO visits.",
+      "If you want a car for platform driving, you can also visit Everest Fleet."
+    ],
+    "published": true,
+    "date": "2026-11-09",
+    "coverImage": {
+      "label": "Daily post cover",
+      "url": "/blog/auto/digilocker-mparivahan-documents-guide-for-cab-drivers.webp",
+      "alt": "A driver walking toward a parked grey car on a quiet Indian street after sunset."
+    },
+    "sources": [
+      {
+        "title": "Standard Operating Procedure for Acceptance of Transport Related Information in Electronic Form",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1585679&lang=2&reg=48"
+      },
+      {
+        "title": "Ministry of Road Transport & Highways Issues Standard Operating Procedure for Acceptance of Transport Related Information in Electronic form",
+        "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=186545"
+      },
+      {
+        "title": "Ministry Notification",
+        "url": "https://mparivahan.parivahan.gov.in/mstatic/english/ministry-advisory.html"
+      },
+      {
+        "title": "Documents Required in Original While Driving",
+        "url": "https://traffic.delhipolice.gov.in/en/node/60"
+      }
+    ]
+  },
+  {
     "slug": "telangana-automated-driving-test-tracks-driver-guide",
     "locale": "en",
     "title": "Telangana Automated Driving Test Tracks Driver Guide",
