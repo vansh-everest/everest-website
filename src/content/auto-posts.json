@@ -1,5 +1,60 @@
 [
   {
+    "slug": "barrier-less-tolling-guide-for-cab-drivers-on-highways",
+    "locale": "en",
+    "title": "Barrier-less Tolling Guide for Cab Drivers on Highways",
+    "excerpt": "Learn what NHAI’s new MLFF toll design means for FASTag, highway trips, and e-notices.",
+    "body": [
+      "NHAI has issued new guidelines for barrier-less Multi-Lane Free Flow tolling on four-lane and wider National Highways. For cab drivers, the main change is simple: at MLFF toll points, the system is designed to read your vehicle while it is moving, and the toll is deducted digitally instead of making you stop at a booth.",
+      "## What has changed at highway toll plazas",
+      "According to the Press Information Bureau, NHAI issued the guidelines on 6 November 2026 to standardise the design and infrastructure of MLFF toll plazas on four-lane and above National Highways. These guidelines cover toll plaza layout, lane configuration, gantries, lighting, signage, road safety features, and support facilities.",
+      "The system is meant for upcoming and ongoing National Highway projects. Projects that are still at the Detailed Project Report stage will add the new design in their documents. Projects that have already been awarded or are under construction will adopt the changes through applicable contract provisions, according to PIB.",
+      "In normal words, you may start seeing more toll locations where there is no boom barrier in front of your car. The tolling equipment will be on gantries above the road. You should drive through the tolling zone as guided by signs and lane markings, without sudden stops or lane changes.",
+      "The Indian Express reported that for new MLFF layouts, a four-lane highway will have eight fee plaza lanes, a six-lane highway will have 10 toll lanes, and an eight-lane highway will have 12 toll lanes at the toll gate. The report said these counts include spare lanes for emergencies.",
+      "## How MLFF collects toll from your car",
+      "ICICI Bank’s FASTag page explains that MLFF is a barrier-free toll collection system at select National Highways. It identifies vehicles in motion and deducts toll charges digitally, using FASTag and vehicle identification systems.",
+      "The Indian Express reported that the system uses gantry-mounted RFID readers, Automatic Number Plate Recognition cameras, and other equipment. RFID reading connects to your FASTag. Number plate recognition helps identify the vehicle registration number.",
+      "For you, the biggest habit is to keep the car moving steadily through the tolling zone. Follow the lane shown for your vehicle, keep enough distance from the car ahead, and do not cut across lanes near the gantry. NHAI’s PIB release says the guidelines also provide for advance information, guidance signs, electronic variable message signs, and adequate lighting at toll plazas.",
+      "This does not mean every toll plaza in India has changed today. PIB says the new design applies to future and under-construction projects. ICICI Bank also describes MLFF as being used at select National Highways, so you should still be ready for normal FASTag toll plazas on many routes.",
+      "## What cab drivers should check before a highway trip",
+      "Before taking an airport, outstation, or long city-to-city trip, check your FASTag balance. ICICI Bank advises customers to maintain sufficient FASTag balance to avoid e-notices or penalties under MLFF tolling.",
+      "Check that the FASTag is properly pasted on the front windscreen. A tag kept loose in the dashboard, covered by a sun film edge, or pasted in the wrong place may not read properly. If the tag does not read at an MLFF point, the system may treat the toll as unpaid.",
+      "Keep your High Security Registration Plate valid and clearly visible. ICICI Bank says drivers should use a valid HSRP and keep the vehicle registration number clearly visible. Do not cover the plate with a frame, cloth, dirt, or decorative item, because the camera has to read it.",
+      "Also make sure the FASTag belongs to the same vehicle. If you drive different cars on different days, do not mix tags between cars. A mismatch between tag and vehicle details can create a payment problem later.",
+      "## What to do if you receive an e-notice",
+      "ICICI Bank says an e-notice may be issued if toll payment could not be processed because of insufficient FASTag balance, improper FASTag placement, invalid vehicle details, or non-compliance with toll guidelines. This is important for drivers because you may cross a toll point without stopping and only notice the issue later.",
+      "If you receive a message about an e-notice, check it only on the official NHAI e-notice portal mentioned by your FASTag issuer or bank. ICICI Bank says customers can check e-notice details on the NHAI portal by entering the vehicle number and verifying through OTP.",
+      "If payment is pending, ICICI Bank says it can be completed online through options such as UPI, net banking, or wallet. After successful payment, save the receipt. Keep a screenshot until the issue is cleared, especially if you drive the same highway often.",
+      "Do not ignore repeated FASTag failures. First add balance, then check tag placement, then check whether the vehicle number in your FASTag account is correct. If the problem continues, contact your FASTag bank or issuer before your next long trip.",
+      "## Daily driving habits for smoother toll crossing",
+      "Slow, steady driving is better than last-second braking near a tolling gantry. NHAI’s guidelines focus on signage, lighting, and road safety at MLFF toll plazas, so watch the advance boards and choose your lane early.",
+      "Keep the windshield area clean around the FASTag. In dusty weather, after rain, or after a car wash, quickly check whether the tag area and number plates are clean. This takes less than a minute and can reduce payment trouble.",
+      "For cab drivers, toll delays affect trip time, fuel use, and customer experience. The PIB release says the initiative aims to reduce queues, waiting time, and fuel consumption at toll plazas. The best way to get that benefit is to keep your documents, FASTag, HSRP, and lane discipline in order.",
+      "If you drive with multiple apps, plan enough toll balance for the full working day, not only for one trip. Highway pickups and drop-offs can change quickly, and topping up before starting work is easier than handling a failed toll deduction during a ride. If you need a car for cab work, Everest Fleet can be one place to check."
+    ],
+    "published": true,
+    "date": "2026-11-10",
+    "coverImage": {
+      "label": "Daily post cover",
+      "url": "/blog/auto/barrier-less-tolling-guide-for-cab-drivers-on-highways.webp",
+      "alt": "Dashboard of a cab at night with phone, keys and folded document"
+    },
+    "sources": [
+      {
+        "title": "NHAI Guidelines to Standardise Design and Infrastructure for Multi-Lane Free Flow Tolling on Four-Lane and Above National Highways",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2333654&lang=1&reg=3"
+      },
+      {
+        "title": "Multi-Lane Free Flow (MLFF) Tolling",
+        "url": "https://www.icici.bank.in/personal-banking/payments/fastag/multi-lane-free-flow-tolling"
+      },
+      {
+        "title": "Barrier-less system to reduce toll lanes in new highways",
+        "url": "https://indianexpress.com/article/business/barrier-less-tolling-system-new-highways-10943979/"
+      }
+    ]
+  },
+  {
     "slug": "digilocker-mparivahan-documents-guide-for-cab-drivers",
     "locale": "en",
     "title": "DigiLocker and mParivahan Documents Guide for Cab Drivers",
