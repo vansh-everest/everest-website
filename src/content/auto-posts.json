@@ -1,5 +1,64 @@
 [
   {
+    "slug": "puc-certificate-guide-for-cab-drivers-in-india",
+    "locale": "en",
+    "title": "PUC Certificate Guide for Cab Drivers in India",
+    "excerpt": "Learn when to renew your PUC, where to get it checked, what it costs, and how to download the certificate online.",
+    "body": [
+      "A valid Pollution Under Control certificate is a small document, but it can affect your whole working day. This guide explains when a cab needs PUC, where to get it, what to carry, and how to check the certificate online before you start trips.",
+      "## What a PUC certificate is and who needs it",
+      "A PUC certificate shows that your vehicle’s emissions are within the permitted limit at the time of testing. The Ministry of Road Transport and Highways said in a Press Information Bureau note dated 22 July 2021 that, after one year from first registration, every motor vehicle must carry a valid Pollution Under Control certificate issued by an agency authorised by the State Government.",
+      "This applies to petrol, diesel, CNG, LPG and bi-fuel cars. It applies whether you drive on Uber, Ola, Rapido, a local taxi stand, company duty or personal trips. If the car is on the road, the document should be valid and available when checked.",
+      "For a driver, the main point is simple. Do not wait for a message, challan or fitness work to check your PUC date. Look at the expiry date on the certificate when you check fuel, FASTag, insurance and tyre pressure.",
+      "## Validity dates you should remember",
+      "The central rule explained by the Ministry says a vehicle must carry PUC after the first year from the date of first registration. The same PIB note says the validity is six months, with twelve months for vehicles manufactured as per BS-IV or BS-VI norms.",
+      "Most app cabs in large cities are BS-IV or BS-VI, but you should not guess from the model name. Check the emission norm in the RC or ask the authorised PUC centre to confirm it when the test is done. The safe habit is to follow the expiry date printed on your own certificate, because that is the date an officer or portal will read.",
+      "Set a phone reminder seven days before expiry. If you share the car with another driver, put the date in both phones and keep a photo of the certificate in the trip document folder. If the car goes for service near the expiry date, finish the PUC on the same day so the vehicle does not return to work with an expired certificate.",
+      "## Where to get the test and what it may cost",
+      "PUC tests are done at authorised pollution checking centres. The Ministry has advised State Transport Departments to mandate PUC centres at fuel stations, and many cities also have centres at workshops or transport depots.",
+      "In Delhi, the Transport Department’s citizen charter said there were 668 computerised pollution checking centres at petrol pumps and workshops when that charter was issued. The same Delhi document listed pollution checking fees of Rs 80 for petrol, CNG, LPG and bi-fuel four-wheelers, and Rs 100 for diesel vehicles.",
+      "Some locations have their own displayed charges. For example, Delhi Transport Corporation’s page for 41 PUCC centres in DTC depots lists Rs 94.40 for private four-wheelers, and says those centres work from 1100 to 1930 hours daily except public holidays. This shows why you should check the displayed fee at the centre before the test, especially if you drive in another city or state.",
+      "Before the test, keep the engine in normal running condition. A car that has not been serviced, has a dirty air filter, shows smoke, or has a fault light may fail or give poor readings. For CNG cabs, regular servicing matters because rough idling and wrong tuning can increase emissions and waste fuel.",
+      "## How to download and check your PUC online",
+      "After the test is passed, the certificate should be available through the central PUC system. India Today’s guide says you can visit the official Parivahan PUC page, choose the PUC Certificate section, enter the registration number, the last five characters of the chassis number, and the security code, then view, print or download the certificate if it is valid.",
+      "Do this once after every test. If the centre gives you a paper certificate, still check the online record before you leave or later the same day. If the online record does not show correctly, go back to the centre while the test details are fresh.",
+      "Keep one paper copy in the car and one digital copy on your phone. The Ministry said in a PIB note dated 5 December 2019 that electronic documents in DigiLocker or mParivahan are to be accepted at par with transport authority certificates for vehicle documents. Still, a paper copy helps when your phone battery is low, internet is weak, or another driver is using the car.",
+      "## What can happen if the PUC is not valid",
+      "Section 190 of the Motor Vehicles Act deals with vehicles that violate standards for road safety, noise and air pollution. IndiaCode shows that, as on 14 October 2026, the punishment under Section 190 for violating prescribed air pollution standards can include a fine up to Rs 10,000, and other consequences mentioned in that section.",
+      "For a working driver, the bigger problem is lost time. A stop for documents, a visit to a centre during peak hours, or a portal correction can break your driving plan for the day. It is easier to renew before expiry during a quiet hour, such as after breakfast trips or before evening demand starts.",
+      "Make PUC part of your monthly car check. Look at RC, insurance, permit where applicable, fitness where applicable, driving licence, badge where required, FASTag balance and PUC together. If you need a car for app-based driving, Everest Fleet is one place where drivers can go for a car."
+    ],
+    "published": true,
+    "date": "2026-11-12",
+    "coverImage": {
+      "label": "Daily post cover",
+      "url": "/blog/auto/puc-certificate-guide-for-cab-drivers-in-india.webp",
+      "alt": "Rainy view through a cab windscreen near a fuel station testing bay"
+    },
+    "sources": [
+      {
+        "title": "Government standardises the Pollution Under Control Certificate (PUCC) form to a common format to be issued across the country",
+        "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1737647&lang=2&reg=48"
+      },
+      {
+        "title": "table id=\"e1\"",
+        "url": "https://transport.delhi.gov.in/sites/default/files/2022-08/citizen_charter_2018_transport.pdf"
+      },
+      {
+        "title": "41 PUCC IN DTC DEPOTS",
+        "url": "https://dtc.delhi.gov.in/dtc/41-pucc-dtc-depots"
+      },
+      {
+        "title": "How to download your PUC certificate online",
+        "url": "https://www.indiatoday.in/information/story/how-to-download-your-puc-certificate-online-1800908-2021-05-10"
+      },
+      {
+        "title": "MV Act Section 190: Using vehicle in unsafe condition",
+        "url": "https://indiacode.ecourtsindia.com/mv-act/section/190/"
+      }
+    ]
+  },
+  {
     "slug": "chargezone-fast-chargers-guide-for-ev-cab-drivers",
     "locale": "en",
     "title": "ChargeZone Fast Chargers Guide for EV Cab Drivers",
