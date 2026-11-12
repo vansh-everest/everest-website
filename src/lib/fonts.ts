@@ -21,11 +21,15 @@ const jakarta = Plus_Jakarta_Sans({
   weight: ["700", "800"],
 });
 
+// Not preloaded: the files load only when a page sets text in that script, so the English
+// pages do not pay for six Indic faces. A preload is site-wide here (every root layout imports
+// this file): Devanagari and Telugu once put 245 KB ahead of the home page's hero photo on phones.
 const devanagari = Noto_Sans_Devanagari({
   variable: "--font-deva-src",
   subsets: ["devanagari"],
   weight: ["400", "600", "700"],
   display: "swap",
+  preload: false,
 });
 
 const telugu = Noto_Sans_Telugu({
@@ -33,10 +37,9 @@ const telugu = Noto_Sans_Telugu({
   subsets: ["telugu"],
   weight: ["400", "600", "700"],
   display: "swap",
+  preload: false,
 });
 
-// Not preloaded: the files load only when a page sets text in that script, so the English
-// pages do not pay for six Indic faces.
 const kannada = Noto_Sans_Kannada({
   variable: "--font-knda-src",
   subsets: ["kannada"],
